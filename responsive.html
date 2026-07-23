@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Design (Basic CSS)</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        line-height: 1.6;
+    }
+
+    header {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        background: #555;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        color: white;
+        padding: 10px;
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        background: #777;
+    }
+
+    /* CONTAINER */
+    .container {
+        width: 100%;
+        overflow: hidden; /* clears floats */
+        padding: 15px;
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+        width: 30%;
+        float: left;
+        background: #f4f4f4;
+        padding: 15px;
+    }
+
+    /* CONTENT */
+    .content {
+        width: 70%;
+        float: left;
+        padding: 15px;
+    }
+
+    /* CARDS */
+    .card {
+        width: 30%;
+        float: left;
+        margin: 1.66%;
+        background: #ddd;
+        padding: 20px;
+        text-align: center;
+    }
+
+    footer {
+        clear: both;
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    /* 📱 MOBILE VIEW */
+    @media (max-width: 768px) {
+
+        .sidebar,
+        .content {
+            width: 100%;
+            float: none;
+        }
+
+        .card {
+            width: 100%;
+            margin: 10px 0;
+            float: none;
+        }
+
+        nav a {
+            display: block;
+            border-bottom: 1px solid #666;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Responsive Design (Basic CSS)</h1>
+    <p>Resize screen to see changes</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Sidebar</h3>
+        <p>This is the sidebar section.</p>
+    </div>
+
+    <div class="content">
+        <h2>Main Content</h2>
+        <p>This is the main content area.</p>
+
+        <div class="card">Card 1</div>
+        <div class="card">Card 2</div>
+        <div class="card">Card 3</div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Basic CSS Responsive Demo</p>
+</footer>
+
+</body>
+</html>
